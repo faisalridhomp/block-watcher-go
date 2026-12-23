@@ -1,0 +1,4 @@
+block-watcher-go
+*.test
+coverage.out
+.env
